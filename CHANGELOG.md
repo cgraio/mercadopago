@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## main [(unreleased)](https://github.com/ombulabs/mercadopago/compare/v3.1.0...HEAD)
 
 * <INSERT YOUR FEATURE OR BUGFIX HERE>
+* CHORE: Allow faraday 1.x and 2.x
 
 ## v3.1.0 / 2024-12-02 [(commits)](https://github.com/ombulabs/mercadopago/compare/v3.0.0...v3.1.0)
 
